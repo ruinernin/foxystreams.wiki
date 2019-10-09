@@ -1,6 +1,6 @@
 Overview
 ========
-There are plenty of plugins which already provide the feature set this plugin intends to provide. However the goal of this plugin is to provide a minimal feature-set, hopefully meaning it is; _fast_; easily forkable; easily maintainable; easily extended; easy to use; and easily audited. The priorities being pretty much in that order.
+There are plenty of plugins which already provide the feature-set this plugin intends to provide. However the goal of this plugin is to provide a minimal feature-set, hopefully meaning it is; _fast_; easily forkable; easily maintainable; easily extended; easy to use; and easily audited. The priorities being pretty much in that order.
 
 TL;DR
 -----
