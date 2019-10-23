@@ -43,8 +43,8 @@ CI/CD
 
 This repo uses CircleCI to build and release versions of the plugin to Kodi
 clients. In summary all commits which are not on the master branch are built
-and then released in the dev repo. Any tag which is pushed built and released in
-the main repo with the tag substituted in as the version.
+and then released in the dev repo. Any tag which is pushed is built and released
+in the main repo with the tag substituted in as the version.
 
 The dev repo is available in the /devrepo branch.
 
