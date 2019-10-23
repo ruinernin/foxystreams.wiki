@@ -56,7 +56,7 @@ Install OpenMeta
 Install FoxyStreams
 ===================
 
- 1. Back to install addons and this time select_ FoxyStreams Repo_.
+ 1. Back to install addons and this time select _FoxyStreams Repo_.
  2. Video add-ons.
  3. FoxyStreams.
  4. Install.
@@ -65,10 +65,10 @@ Install FoxyStreams
 
 Real-Debrid
 -----------
- 1. Debrid Provider
- 2. RealDebrid
- 3. OK
- 4. Open
+ 1. Debrid Provider.
+ 2. RealDebrid.
+ 3. OKl
+ 4. Open.
  5. On another device in a browser navigate to https://real-debrid.com/device .
  6. Enter the code displayed.
  7. Go back to settings for FoxyStreams.
