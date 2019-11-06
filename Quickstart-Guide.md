@@ -6,9 +6,9 @@ Requirements
 ============
 
  * Network connected device running Kodi v18.
- * Premium account on [https://real-debrid.com/](Real-Debrid) or
-   [https://www.premiumize.me/](Premiumize.me).
- * Free or VIP account on [https://trakt.tv/](Trakt).
+ * Premium account on [Real-Debrid](https://real-debrid.com/) or
+   [Premiumize.me](https://www.premiumize.me/).
+ * Free or VIP account on [Trakt](https://trakt.tv/).
  * ~10 minutes of time.
 
 
