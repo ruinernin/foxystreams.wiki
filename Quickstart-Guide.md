@@ -65,27 +65,37 @@ Install FoxyStreams
 
 Real-Debrid
 -----------
- 1. Debrid Provider.
- 2. RealDebrid.
- 3. OKl
- 4. Open.
- 5. On another device in a browser navigate to https://real-debrid.com/device .
- 6. Enter the code displayed.
- 7. Go back to settings for FoxyStreams.
+ 1. RealDebrid settings category
+ 2. Enable
+ 3. OK
+ 4. Open FoxyStreams and follow auth instructions
 
 Premiumize
 ----------
- 1. Debrid Provider.
- 2. Premiumize.
- 3. Premiumize API Key.
- 4. Enter the API Key found in your Premiumize account dashboard.
+ 1. Premiumize settings category
+ 2. Enable
+ 3. Premiumize API Key
+    * Enter the API Key found in your Premiumize account dashboard.
+
+Multiple Debrid
+---------------
+If you're using multiple debrid services use the priority setting to set the
+order of preference with a lower number meaning a higher priority. All found
+magnets are initially checked against the cache of the highest priority service
+with the uncached results then checked against the next service by priority.
+This process is repeated until either all results are found to be cached or all
+services are exhausted.
+
+If an uncached result is selected it is added to the debrid service with the
+highest priority.
 
 Search categories
 -----------------
+These categories are only respected by the TorrentAPI scraper of FoxyStreams.
+
  1. In the _Search categories_ setting section choose the categories to enable.
     You should enable at least one movie category and one TV category.
  2. The _Scene Releases Only_ switch is explained in the main project README.
- 3. OK.
 
 Usage
 =====
