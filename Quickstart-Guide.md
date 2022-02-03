@@ -1,11 +1,11 @@
-This guide assumes a clean install of Kodi v18 Leia. The end result of following
-the steps below is OpenMeta paired with FoxyStreams, with library content being
+This guide assumes a clean install of Kodi v19 Matrix. The end result of following
+the steps below is FoxyMeta paired with FoxyStreams, with library content being
 selected based on collections in Trakt.
 
 Requirements
 ============
 
- * Network connected device running Kodi v18.
+ * Network connected device running Kodi v19.
  * Premium account on [Real-Debrid](https://real-debrid.com/) or
    [Premiumize.me](https://www.premiumize.me/).
  * Free or VIP account on [Trakt](https://trakt.tv/).
@@ -19,39 +19,16 @@ Install Repos
  2. File manager.
  3. Add source
     1. Select `<None>`.
-    2. Enter `https://a4k-openproject.github.io/`
-    3. Enter a unique name, e.g. `a4k`
-    4. OK
- 4. Add source
-    1. Select `<None>`.
     2. Enter `https://ruinernin.github.io/kodi/`
     3. Enter a unique name, e.g. `foxy`
     4. OK
- 5. Back up to settings.
- 6. Add-ons.
- 7. Install from zip file, a message about unkown sources appears.
+ 4. Back up to settings.
+ 5. Add-ons.
+ 6. Install from zip file, a message about unkown sources appears.
     1. Settings.
     2. Enable `Unknown sources` switch. Read the message and decide action.
     3. Back up, select Install from zip file again.
- 8. Install the repo from the first source you added (e.g. `a4k`).
- 9. Install the _non `-dev`_ repo from the second source added (e.g. `foxy`).
-
-
-Install OpenMeta
-================
-
- 1.  Go to settings and addons as before.
- 2.  Install from repository.
- 3.  Addons4Kodi repository.
- 4.  Video add-ons.
- 5.  OpenMeta.
- 6.  Install.
- 7.  After installation has completed select OpenMeta again.
- 8.  Configure.
- 9.  Trakt.
- 10. Authenticate Trakt, follow instructions.
- 11. Enable sync of collections to Kodi.
- 12. OK.
+ 7. Install the two _non `-beta`_ repos source added (e.g. `foxy`).
 
 Install FoxyStreams
 ===================
@@ -96,6 +73,18 @@ These categories are only respected by the TorrentAPI scraper of FoxyStreams.
  1. In the _Search categories_ setting section choose the categories to enable.
     You should enable at least one movie category and one TV category.
  2. The _Scene Releases Only_ switch is explained in the main project README.
+
+
+Install FoxyMeta
+================
+ 1. Install FoxyMeta from repo.
+ 2. Configure
+  1. Authorize trakt
+  2. Configure autosync as appropriate
+  3. Do force sync as appropriate
+ 3. Go to Videos -> Files
+    * Set content movies & single folder on movies dir
+    * Set content TV on TV dir
 
 Usage
 =====
